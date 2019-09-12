@@ -37,7 +37,9 @@ A **Inforedes** atualmente é uma empresa que trabalha na área social, focada e
 
 **Divisão e Organização Interna**
 
- **Inforedes** se divide em áreas de atuação interna, sendo o gestor de todos eles o presidente, e sub gestores que cuidam das áreas divididas em: Conselho Estatuário, Conselho Executivo, Conselho dos Membros Honorários, que são responsáveis respectivamente pelo, Núcleo de captação de recursos, Núcleo Administrativo Financeiro (Dividido em Departamento Pessoal e Marketing) e Núcleo Pedagógico e Metodológico de Elaboração de Projetos.
+ **Inforedes** 
+
+Se divide em áreas de atuação interna, sendo o gestor de todos eles o presidente, e sub gestores que cuidam das áreas divididas em: Conselho Estatuário, Conselho Executivo, Conselho dos Membros Honorários, que são responsáveis respectivamente pelo, Núcleo de captação de recursos, Núcleo Administrativo Financeiro (Dividido em Departamento Pessoal e Marketing) e Núcleo Pedagógico e Metodológico de Elaboração de Projetos.
 
  O conselho Estatuário fica responsável por observar e avaliar quais serão as necessidades financeiras e demais recursos que serão necessários para a execução dos projetos sociais, gerenciando o Núcleo de Captação de recursos para encontrar parcerias que gerem todos os recursos necessários.
 
