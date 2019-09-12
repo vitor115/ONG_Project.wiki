@@ -3,13 +3,13 @@
 ## **Apresentação dos integrantes**
 
 
-* Vitor Ravacci Nunes de Oliveira: Estagiário na empresa _Tembici_ e Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
+* **Vitor Ravacci Nunes de Oliveira:** Estagiário na empresa _Tembici_ e Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
 
 
-* Pedro Joanini Cardoso: Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
+* **Pedro Joanini Cardoso:** Monitor de Matemática Discreta e Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
 
 
-* Lucas Toneto Pires: Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
+* **Lucas Toneto Pires:** Ex Monitor de Algoritmos de Programação e Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
 
 
 ***
