@@ -7,3 +7,12 @@
 ### Pedro Joanini Cardoso - 31852238
 
 ### Lucas Toneto Pires - 31817017
+
+# Sobre o Projeto
+
+Inforedes 
+
+A Inforedes atualmente é uma empresa que trabalha na área social, focada em desenvolver projetos de integracao com a sociedade, educacionais e de apoio a populacoes carentes que vivem na margem da sociedade.
+ A missão que a empresa carrega é contribuir para o desenvolvimento humano, seja ele social educacional e até cultural, com o objetivo de fortalecer as estruturas familiares e promover uma vida digna para todas as pessoas, tudo isso através de todo apoio possivel, seja ele público, privado, nacional e internacional em projetos que promovem a sustentabilidade e responsabilidade social. Tendo como visão ser modelo de instituicao protagonista em fazer tais tipos de acoes que revertem o quadro de marginalizacao social que carrega-se atualmente.
+ Os valores da empresa está no compromisso, sustentabilidade, na ética, nos negócios, nas redes e empreendedorismos sociais e na transparência; Tornando assim o processo empresarial muito mais claro e prevendo que todas acoes tomadas pela empresa carregarão junto de si os valores éticos e morais.
+ Inforedes se divide em áreas de atuacao interna, sendo o gestor de todos eles o presidente, e sub gestores que cuidam das áreas divididas em: Conselho Estatuário, Conselho Executivo, Conselho dos Membros Honorários 
