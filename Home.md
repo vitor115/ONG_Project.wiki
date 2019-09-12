@@ -3,7 +3,7 @@
 ## **Apresentação dos integrantes**
 
 
-* Vitor Ravacci Nunes de Oliveira (31817750) Estagiário na empresa _Tembici _ e Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
+* Vitor Ravacci Nunes de Oliveira (31817750) Estagiário na empresa  _Tembici _  e Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
 
 
 ***
