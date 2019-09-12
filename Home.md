@@ -18,7 +18,7 @@
 
 # Sobre o Projeto
 
-**Inforedes** 
+## **Inforedes** 
 
 A **Inforedes** atualmente é uma empresa que trabalha na área social, focada em desenvolver projetos de integração com a sociedade, educacionais e de apoio a populações carentes que vivem na margem da sociedade.
 
