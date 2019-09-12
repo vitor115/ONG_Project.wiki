@@ -55,4 +55,4 @@ A **Inforedes** atualmente é uma empresa que trabalha na área social, focada e
 Os projetos sociais que a ONG executa hoje, necessita de vários recursos para gerar esse tão grande impacto social, para isso ela interage com diversos parceiros como o a Prefeitura da Cidade de São Paulo, o FUMCAD (Fundo Municipal dos Direitos da Criança e do Adolescente) e demais empresas Privadas.
 
 
-![Cidade São Paulo](https://cdn.discordapp.com/attachments/425776473299746816/621856024382668820/unknown.png)
+![Cidade São Paulo](https://cdn.discordapp.com/attachments/425776473299746816/621856024382668820/unknown.png) ![FUMCAD](https://cdn.discordapp.com/attachments/425776473299746816/621856193815511050/unknown.png)
