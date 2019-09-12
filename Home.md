@@ -34,7 +34,7 @@ A **Inforedes** atualmente é uma empresa que trabalha na área social, focada e
 
 ***
 
-**Divisão e Organização Interna**
+## **Divisão e Organização Interna**
 
  **Inforedes** Se divide em áreas de atuação interna, sendo o gestor de todos eles o presidente, e sub gestores que cuidam das áreas divididas em: Conselho Estatuário, Conselho Executivo, Conselho dos Membros Honorários, que são responsáveis respectivamente pelo, Núcleo de captação de recursos, Núcleo Administrativo Financeiro (Dividido em Departamento Pessoal e Marketing) e Núcleo Pedagógico e Metodológico de Elaboração de Projetos.
 
@@ -49,3 +49,7 @@ A **Inforedes** atualmente é uma empresa que trabalha na área social, focada e
 
 
 ![Organograma Inforedes](https://cdn.discordapp.com/attachments/621831879401799720/621841940396244993/unknown.png)
+
+
+## **Parcerias**
+Os projetos sociais que a ONG executa hoje, necessita de vários recursos para gerar esse tão grande impacto social, para isso ela interage com diversos parceiros como o a Prefeitura da Cidade de São Paulo, o FUMCAD (Fundo Municipal dos Direitos da Criança e do Adolescente) e demais empresas Privadas.
