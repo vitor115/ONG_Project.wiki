@@ -1,6 +1,6 @@
 Welcome to the Projeto-de-Software wiki!
 
-Integrantes:
+**Integrantes:**
 
 Vitor Ravacci Nunes de Oliveira - 31817750
 
