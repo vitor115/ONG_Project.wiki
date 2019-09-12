@@ -1,5 +1,28 @@
 # Welcome to the Projeto-de-Software wiki!
 
+## **Apresentação dos integrantes**
+
+
+* Vitor Ravacci Nunes de Oliveira (31817750) Estagiário na empresa _Tembici _ e Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
+
+
+***
+
+* Pedro 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Sobre o Projeto
 
 **Inforedes** 
