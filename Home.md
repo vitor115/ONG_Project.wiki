@@ -41,6 +41,12 @@ A **Inforedes** atualmente é uma empresa que trabalha na área social, focada e
 
  O conselho Estatuário fica responsável por observar e avaliar quais serão as necessidades financeiras e demais recursos que serão necessários para a execução dos projetos sociais, gerenciando o Núcleo de Captação de recursos para encontrar parcerias que gerem todos os recursos necessários.
 
+* O conselho Estatuário fica responsável por observar e avaliar quais serão as necessidades financeiras e demais recursos que serão necessários para a execução dos projetos sociais, gerenciando o Núcleo de Captação de recursos para encontrar parcerias que gerem todos os recursos necessários.
+
+*O conselho executivo é o responsável por gerir o órgão interno da empresa, fazendo assim que o Núcleo Administrativo Financeiro execute tanto acoes internas, como o departamento pessoal, gestão de pessoas e RH; Quanto externas, que é tratar a imagem da empresa e alcançar os públicos alvos com o Departamento de Marketing.
+
+*O conselho de Membros Honorários é responsável por gerir o Núcleo Pedagógico e Metodológico de elaboração de projetos, sendo desses o objetivo de elaborar os projetos que alcancem o máximo de pessoas possíveis e ajude a maioria delas usando um método fácil e que abranja os conhecimentos já obtido por elas.
+
 
 
 ![Organograma Inforedes](https://cdn.discordapp.com/attachments/621831879401799720/621841940396244993/unknown.png)
