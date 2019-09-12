@@ -31,4 +31,9 @@ A Inforedes atualmente é uma empresa que trabalha na área social, focada em de
 
  Os **valores** da empresa está no compromisso, sustentabilidade, na ética, nos negócios, nas redes e empreendedorismos sociais e na transparência; Tornando assim o processo empresarial muito mais claro e prevendo que todas acoes tomadas pela empresa carregarão junto de si os valores éticos e morais.
 
- Inforedes se divide em áreas de atuação interna, sendo o gestor de todos eles o presidente, e sub gestores que cuidam das áreas divididas em: Conselho Estatuário, Conselho Executivo, Conselho dos Membros Honorários 
+***
+
+**Divisão e Organização Interna**
+ Inforedes se divide em áreas de atuação interna, sendo o gestor de todos eles o presidente, e sub gestores que cuidam das áreas divididas em: Conselho Estatuário, Conselho Executivo, Conselho dos Membros Honorários.
+![Organograma Empresarial Inforedes](https://cdn.discordapp.com/attachments/621831879401799720/621841940396244993/unknown.png)
+ 
