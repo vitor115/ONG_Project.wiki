@@ -40,4 +40,5 @@ A **Inforedes** atualmente é uma empresa que trabalha na área social, focada e
  O conselho Estatuário fica responsável por observar e avaliar quais serão as necessidades financeiras e demais recursos que serão necessários para a execução dos projetos sociais, gerenciando o Núcleo de Captação de recursos para encontrar parcerias que gerem todos os recursos necessários.
 
 
+
 ![Organograma Inforedes](https://cdn.discordapp.com/attachments/621831879401799720/621841940396244993/unknown.png)
