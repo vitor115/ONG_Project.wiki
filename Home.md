@@ -34,6 +34,7 @@ A Inforedes atualmente é uma empresa que trabalha na área social, focada em de
 ***
 
 **Divisão e Organização Interna**
+
  Inforedes se divide em áreas de atuação interna, sendo o gestor de todos eles o presidente, e sub gestores que cuidam das áreas divididas em: Conselho Estatuário, Conselho Executivo, Conselho dos Membros Honorários.
 
 ![Organograma Inforedes](https://cdn.discordapp.com/attachments/621831879401799720/621841940396244993/unknown.png)
