@@ -46,7 +46,7 @@ A **Inforedes** atualmente é uma empresa que trabalha na área social, focada e
 
 * O conselho de Membros Honorários é responsável por gerir o Núcleo Pedagógico e Metodológico de elaboração de projetos, sendo desses o objetivo de elaborar os projetos que alcancem o máximo de pessoas possíveis e ajude a maioria delas usando um método fácil e que abranja os conhecimentos já obtido por elas.
 
-
+### Organograma
 
 ![Organograma Inforedes](https://cdn.discordapp.com/attachments/621831879401799720/621841940396244993/unknown.png)
 
