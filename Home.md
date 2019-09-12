@@ -3,13 +3,13 @@
 ## **Apresentação dos integrantes**
 
 
-* Vitor Ravacci Nunes de Oliveira (TIA:31817750) Estagiário na empresa _Tembici_ e Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
+* Vitor Ravacci Nunes de Oliveira: Estagiário na empresa _Tembici_ e Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
 
 
-* Pedro Joanini Cardoso (TIA:31852238) Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
+* Pedro Joanini Cardoso: Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
 
 
-* Lucas Toneto Pires (TIA:31817017) Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
+* Lucas Toneto Pires: Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
  
 
 # Sobre o Projeto
