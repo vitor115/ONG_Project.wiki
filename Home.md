@@ -10,6 +10,10 @@
 
 
 * Lucas Toneto Pires: Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
+
+
+***
+
  
 
 # Sobre o Projeto
