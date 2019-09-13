@@ -1,4 +1,4 @@
-# Welcome to the Projeto-de-Software wiki!
+# Bem Vindo a página do Projeto Inforedes!
 
 ## **Apresentação dos integrantes**
 
