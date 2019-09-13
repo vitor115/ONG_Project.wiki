@@ -1,4 +1,4 @@
-# Bem Vindo a página do Projeto Inforedes!
+# Bem Vindo à wiki do Projeto Inforedes!
 
 ## **Apresentação dos integrantes**
 
