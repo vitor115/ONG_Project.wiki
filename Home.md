@@ -83,7 +83,7 @@ Os projetos sociais que a ONG executa hoje, necessita de vários recursos para g
 
 1. O indivíduo em questão primeiramente é abordado pelos orientadores presentes no local na sua hora de chegada
 1. É realizada uma triagem(PIA Plano Individual de Atendimento) para ter o mínimo de informações e necessidades do indivíduo
-1. É emitida uma carteirinha(Nome/Data de Nascimento/Nome dos parentes de 1º grau) para a sua melhor identificação e circulação dentro da ONG 
+1. É emitida uma carteirinha(Nome/Data de Nascimento/Nome dos parentes de 1º grau) para a sua melhor identificação e circulação dentro da ONG(mas pode-se criar uma carteirinha temporária para quem não pretende comparecer na ONG mais de uma vez) 
 1. Gera-se um QR Code permitindo sua entrada e registro no banco de dados na ONG
 
 
