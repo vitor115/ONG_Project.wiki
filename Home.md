@@ -53,3 +53,12 @@ A **Inforedes** atualmente é uma empresa que trabalha na área social, focada e
 
 ## **Parcerias**
 Os projetos sociais que a ONG executa hoje, necessita de vários recursos para gerar esse tão grande impacto social, para isso ela interage com diversos parceiros como o a Prefeitura da Cidade de São Paulo, o FUMCAD (Fundo Municipal dos Direitos da Criança e do Adolescente) e demais empresas Privadas.
+
+
+
+## **Reunião com os representantes da ONG**
+
+# Procedimentos após a chegada de um novo indivíduo:
+
+1. O indivíduo em questão primeiramente é abordado pelos orientadores presentes no local na sua hora de chegada
+1. dhsgds
