@@ -59,8 +59,8 @@ Os projetos sociais que a ONG executa hoje, necessita de vários recursos para g
 ## **Reunião com os representantes da ONG**
 
 
-
 # Procedimentos após a chegada de um novo indivíduo:
+
 
 ***
 
