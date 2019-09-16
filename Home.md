@@ -58,7 +58,12 @@ Os projetos sociais que a ONG executa hoje, necessita de vários recursos para g
 
 ## **Reunião com os representantes da ONG**
 
+
+
 # Procedimentos após a chegada de um novo indivíduo:
+
+***
+
 
 1. O indivíduo em questão primeiramente é abordado pelos orientadores presentes no local na sua hora de chegada
 1. dhsgds
