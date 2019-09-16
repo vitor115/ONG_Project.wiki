@@ -78,9 +78,12 @@ Os projetos sociais que a ONG executa hoje, necessita de vários recursos para g
 * Atendimento Social (9:00)
 * Almoço(11:30 - Limite de 300 pessoas)
 * Oficinas
-   * ashdghasghds
-   * kasdkashjdsa
-* Encaminha-se
+  * Biblioteca(Identificação da pessoa que está com a posse temporária do livro e a identificação individual de cada livro)
+  * kasdkashjdsa
+* Encaminhamento do Centro de Acolhidos(podendo ser livre ou associado à ONG/necessita-se informar o Centro de Acolhidos que era associado)
+* Arrecadamento de doações
+* Reforço das restrições existentes 
+
 
  
 
