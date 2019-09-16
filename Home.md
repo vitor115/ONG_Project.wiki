@@ -55,15 +55,17 @@ A **Inforedes** atualmente é uma empresa que trabalha na área social, focada e
 Os projetos sociais que a ONG executa hoje, necessita de vários recursos para gerar esse tão grande impacto social, para isso ela interage com diversos parceiros como o a Prefeitura da Cidade de São Paulo, o FUMCAD (Fundo Municipal dos Direitos da Criança e do Adolescente) e demais empresas Privadas.
 
 
+***
+
 
 # **Reunião com os representantes da ONG**
 
 
-
-# Procedimentos após a chegada de um novo indivíduo:
-
-***
+# **Procedimentos após a chegada de um novo indivíduo:**
 
 
 1. O indivíduo em questão primeiramente é abordado pelos orientadores presentes no local na sua hora de chegada
-1. dhsgds
+1. É realizada uma triagem(PIA Plano Individual de Atendimento) para ter o mínimo de informações e necessidades do indivíduo
+1. É emitida uma carteirinha(Nome/Data de Nascimento/Nome dos parentes de 1º grau) para a sua melhor identificação e circulação dentro da ONG 
+1. Gera-se um QR Code permitindo sua entrada e registro na ONG
+
