@@ -71,15 +71,15 @@ Os projetos sociais que a ONG executa hoje, necessita de vários recursos para g
 
 
 
-# **Atividades Cotidianas dentro da ONG**
+# **Eventos Diários dentro da ONG**
 
 * Café da manhã(Limite de 100 pessoas)
 * Banho/Lavagem de roupas(9:30 ou 14:00 - Limite de 15 pessoas por horário)
 * Atendimento Social (9:00)
 * Almoço(11:30 - Limite de 300 pessoas)
 * Oficinas
-   *khhjh
-   *hkhjjh
+   * ashdghasghds
+   * kasdkashjdsa
 * Encaminha-se
 
  
