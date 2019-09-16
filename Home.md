@@ -61,6 +61,23 @@ Os projetos sociais que a ONG executa hoje, necessita de vários recursos para g
 # **Reunião com os representantes da ONG**
 
 
+# **Pessoas envolvidas**
+
+* Orientado
+  * Nome
+  * RH
+  * CPF
+* Voluntário
+  * Nome
+  * CPF
+  * RH
+* Convivente
+  * Associado
+    * Obrigatório: Identificador, nome, data de nascimento e nome da mãe
+  * Não associado
+    * Identificador
+
+
 # **Procedimentos após a chegada de um novo indivíduo:**
 
 
@@ -77,11 +94,10 @@ Os projetos sociais que a ONG executa hoje, necessita de vários recursos para g
 * Banho/Lavagem de roupas(9:30 ou 14:00 - Limite de 15 pessoas por horário)
 * Atendimento Social (9:00)
 * Almoço(11:30 - Limite de 300 pessoas)
-* Oficinas
+* Oficinas(Horário/Número de vagas/Responsável pela oficina)
   * Biblioteca(Identificação da pessoa que está com a posse temporária do livro e a identificação individual de cada livro)
-  * kasdkashjdsa
 * Encaminhamento do Centro de Acolhidos(podendo ser livre ou associado à ONG/necessita-se informar o Centro de Acolhidos que era associado)
-* Arrecadamento de doações
+* Arrecadamento de doações(Produto/Doador que recebe recibo ou não/Conveniente associado)
 * Reforço das restrições existentes 
 
 
