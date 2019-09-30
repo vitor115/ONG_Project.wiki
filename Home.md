@@ -101,5 +101,16 @@ Os projetos sociais que a ONG executa hoje, necessita de vários recursos para g
 * Reforço das restrições existentes 
 
 
+
+***
+
+## Diagrama de Classe
+
+"foto do diagrama de classes"
+
+ 
+
+
+
  
 
