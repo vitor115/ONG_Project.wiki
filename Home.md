@@ -114,7 +114,7 @@ Os projetos sociais que a ONG executa hoje, necessita de vários recursos para g
 
 * Funcionário: Classe que deriva outras duas sub-classes(Assistente Social e Orientador), possuindo como atributos _RG, Nome e CPF_ para identificação da pessoa em que está trabalhando; Com uma operação de _AcessarHistórico()_ para que haja melhor controle e registro dos conviventes que escolheram se cadastrar no instituto.
 
-* Orientador: Classe derivada de **Funcionário**, que herda a operação de _AcessarHistórico()_ e seus atributos(RG, Nome, CPF), possuindo novas operações independentes das anteriores, onde o orientador realiza _CheckIn(),AssociarVisitante(), DesenvolverOficina() e EncaminharParaCentro_.
+* Orientador: Classe derivada de **Funcionário**, que herda a operação de _AcessarHistórico()_ e seus atributos(RG, Nome, CPF), possuindo novas operações independentes das anteriores, onde o orientador realiza _CheckIn(), AssociarVisitante(), DesenvolverOficina() e EncaminharParaCentro_.
 
 * Assistente Social: Classe derivada de **Funcionário** que herda os atributos e operações presentes dentro do mesmo, assim como mantém uma relação com os conviventes presentes no instituto.  
 
