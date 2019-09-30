@@ -112,9 +112,9 @@ Os projetos sociais que a ONG executa hoje, necessita de vários recursos para g
 
 * ONG: Órgão responsável pelos institutos de acolhimento, possuindo uma operação _CriarRestrições()_ já que é responsável pela organização e desenvolvimento de regras para serem aplicadas pelos funcionários nas instituições.
 
-* Funcionário: Classe que deriva outras duas sub-classes, possuindo como atributos _RG,Nome e CPF_ para identificação da pessoa em que está trabalhando; Com uma operação de _AcessarHistórico_ para que haja melhor controle e registro dos conviventes que escolheram se cadastrar no instituto.
+* Funcionário: Classe que deriva outras duas sub-classes, possuindo como atributos _RG, Nome e CPF_ para identificação da pessoa em que está trabalhando; Com uma operação de _AcessarHistórico()_ para que haja melhor controle e registro dos conviventes que escolheram se cadastrar no instituto.
 
-* Orientador: Classe derivada de **Funcionário**, que herda a operação de _AcessarHistórico()_ e seus atributos(RG, Nome, CPF), possuindo novas operações independentes das anteriores, onde o orientador realiza _CheckIn(),
+* Orientador: Classe derivada de **Funcionário**, que herda a operação de _AcessarHistórico()_ e seus atributos(RG, Nome, CPF), possuindo novas operações independentes das anteriores, onde o orientador realiza _CheckIn()_,
 
  
 
