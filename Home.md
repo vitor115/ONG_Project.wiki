@@ -122,7 +122,7 @@ Os projetos sociais que a ONG executa hoje, necessita de vários recursos para g
 
 * Associado: Classe derivada de **Convivente**, onde possui mais atributos(_Nome, data de nascimento e nome da mãe_) por ser alguém que utiliza o instituto mais de uma vez possuindo um "privilégio" por ser um associado ele tem a possibilidade de fazer o empréstimo de um livro.
 
-* Não Associado: Classe derivada de **Conviventes**, possui o mesmo atributo e operações do mesmo citado, porém tendo a operação _Associar-se()_ abrindo a possibilidade de se tornar um convivente cadastrado.
+* Não Associado: Classe derivada de **Convivente**, possui o mesmo atributo e operações do mesmo citado, porém tendo a operação _Associar-se()_ abrindo a possibilidade de se tornar um convivente cadastrado.
 
 
  
