@@ -20,5 +20,24 @@
 
 * Não Associado: Classe derivada de **Convivente**, possui o mesmo atributo e operações do mesmo citado, porém tendo a operação _Associar-se()_ abrindo a possibilidade de se tornar um convivente cadastrado.
 
+***
 
- 
+## **Diagrama de caso de uso**
+
+"foto do diagrama de caso de uso"
+
+## Atores:
+
+* Convivente: convivente são todos os usuários da Ong, que podem utilizar diversos serviços oferecidos como participar das refeições, utilizar o chuveiro, tanque de larvar roupa, participar das oficinas, receber doações e ter uma assistência social.
+
+* Não associado: é um convivente que pode se associar para ter privilégios nos serviços oferecidos além de ganhar acesso a livros.
+
+* Associado: É um convivente que além de poder usufruir alguns serviços ele tem também acesso a livros.
+
+* Voluntario: São umas das pessoas que podem desenvolver oficinas para os conviventes.
+
+* Orientador: são os funcionários responsáveis pelo funcionamento da ong. Associando conviventes, criando restrições para os mesmos, fazer seu encaminhamento para centros de acolhimentos, além de poderem desenvolver oficinas.
+
+* Assistente social: pessoa responsável pelo acompanhamento dos conviventes.
+
+
