@@ -2,8 +2,7 @@
 
 ## **Diagrama de Classe**
 
-https://cdn.discordapp.com/attachments/425776473299746816/628401982591205434/Modelo_Classe_de_Dominio.jpg
-
+![](https://cdn.discordapp.com/attachments/425776473299746816/628401982591205434/Modelo_Classe_de_Dominio.jpg)
 ## Classes:
 
 * ONG: Órgão responsável pelos institutos de acolhimento, possuindo uma operação _CriarRestrições()_ já que é responsável pela organização e desenvolvimento de regras para serem aplicadas pelos funcionários nas instituições.
@@ -24,7 +23,7 @@ https://cdn.discordapp.com/attachments/425776473299746816/628401982591205434/Mod
 
 ## **Diagrama de caso de uso**
 
-https://cdn.discordapp.com/attachments/425776473299746816/628401978011025408/Modelo_Caso_de_Uso.jpg
+![](https://cdn.discordapp.com/attachments/425776473299746816/628401978011025408/Modelo_Caso_de_Uso.jpg)
 ## Atores:
 
 * Convivente: convivente são todos os usuários da Ong, que podem utilizar diversos serviços oferecidos como participar das refeições, utilizar o chuveiro, tanque de larvar roupa, participar das oficinas, receber doações e ter uma assistência social.
