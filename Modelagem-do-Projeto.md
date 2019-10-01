@@ -2,7 +2,7 @@
 
 ## **Diagrama de Classe**
 
-"foto do diagrama de classes"
+https://cdn.discordapp.com/attachments/425776473299746816/628401982591205434/Modelo_Classe_de_Dominio.jpg
 
 ## Classes:
 
@@ -24,8 +24,7 @@
 
 ## **Diagrama de caso de uso**
 
-"foto do diagrama de caso de uso"
-
+https://cdn.discordapp.com/attachments/425776473299746816/628401978011025408/Modelo_Caso_de_Uso.jpg
 ## Atores:
 
 * Convivente: convivente são todos os usuários da Ong, que podem utilizar diversos serviços oferecidos como participar das refeições, utilizar o chuveiro, tanque de larvar roupa, participar das oficinas, receber doações e ter uma assistência social.
