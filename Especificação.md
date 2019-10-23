@@ -22,5 +22,14 @@
 1. Sistema: Sistema valida o QR Code
 1. Sistema: Sistema salva a frequência da atividade sob o convivente em questão e decrementa o numero de vagas
 
-### Fluxo Alternativo de Check-In
+### Fluxo Alternativo de Check-In Passo-2 (limite de vagas)
+
+2- Sistema: Verifica que não ha vaga na ação solicitada 
+3- Sistema: Sistema volta para o passo 1
+
+### Fluxo Alternativo de Check-In Passo-5(QR Code invalido)
+
+5- Sistema: Sistema checa a invalidade do QR Code apresentado
+6- Sistema: Sistema volta para o passo 4
+
 
