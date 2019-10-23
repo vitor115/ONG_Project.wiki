@@ -24,12 +24,12 @@
 
 ### Fluxo Alternativo de Check-In Passo-2 (limite de vagas)
 
-2- Sistema: Verifica que não ha vaga na ação solicitada 
-3- Sistema: Sistema volta para o passo 1
+2. Sistema: Verifica que não ha vaga na ação solicitada 
+3. Sistema: Sistema volta para o passo 1
 
 ### Fluxo Alternativo de Check-In Passo-5(QR Code invalido)
 
-5- Sistema: Sistema checa a invalidade do QR Code apresentado
-6- Sistema: Sistema volta para o passo 4
+5. Sistema: Sistema checa a invalidade do QR Code apresentado
+6. Sistema: Sistema volta para o passo 4
 
 
