@@ -9,6 +9,8 @@
 3. Sistemas: Sistema informa uma mensagem de erro "convivente já cadastrado"
 4. Sistema: Sistema volta para o passo 1
 
+### Caso de Uso Específico
+https://cdn.discordapp.com/attachments/425776473299746816/636680523212652564/unknown.png
 
 ***
 
@@ -39,6 +41,8 @@
 3. Sistema: Sistema abre a opção para a leitura do QR Code e mostra o numero de vagas disponíveis 
 4. Sistema: Sistema volta para o passo 4
 
+### Caso de Uso Específico
+https://cdn.discordapp.com/attachments/425776473299746816/636680643874390036/unknown.png
 
 ***
 
@@ -55,3 +59,7 @@ Fluxo Alternativo de Acolhimento Passo-4(QR Code invalido)
 
 4. Sistema: Sistema checa a validade do QR Code apresentado
 5. Sistema: Sistema volta para o passo 1
+
+### Caso de Uso Específico
+
+https://cdn.discordapp.com/attachments/425776473299746816/636680746534305813/unknown.png
