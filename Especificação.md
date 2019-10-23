@@ -12,6 +12,10 @@
 ### Caso de Uso Específico
 ![Caso de Uso](https://cdn.discordapp.com/attachments/425776473299746816/636680523212652564/unknown.png)
 
+
+### Telas do protótipo
+![](https://cdn.discordapp.com/attachments/425776473299746816/636683809886044161/unknown.png)
+
 ***
 
 
@@ -41,9 +45,15 @@
 3. Sistema: Sistema abre a opção para a leitura do QR Code e mostra o numero de vagas disponíveis 
 4. Sistema: Sistema volta para o passo 4
 
+
+
 ### Caso de Uso Específico
 
 ![Caso de Uso](https://cdn.discordapp.com/attachments/425776473299746816/636680643874390036/unknown.png)
+
+### Telas do protótipo
+
+![](https://cdn.discordapp.com/attachments/425776473299746816/636683955403489300/unknown.png)
 
 ***
 
@@ -64,3 +74,7 @@ Fluxo Alternativo de Acolhimento Passo-4(QR Code invalido)
 ### Caso de Uso Específico
 
 ![Caso de Uso](https://cdn.discordapp.com/attachments/425776473299746816/636680746534305813/unknown.png)
+
+### Telas do Protótipo
+
+![](https://cdn.discordapp.com/attachments/425776473299746816/636684045757054978/unknown.png)
