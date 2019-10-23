@@ -1,4 +1,4 @@
-##  Fluxo Principal de cadastro
+##  Fluxo Principal de Cadastro
 
 1- Ator: Funcionário recebe as informações passadas pelo novo convivente(Nome, nome da mãe e data de nascimento)
 2- Sistema: Sistema pesquisa se as informações recebidas não foram previamente cadastradas
@@ -9,3 +9,15 @@
 3- Sistemas: Sistema informa uma mensagem de erro "convivente já cadastrado"
 4- Sistema: Sistema volta para o passo 1
 
+
+***
+
+
+## Fluxo Principal de Check-In
+
+1- Ator: Funcionário seleciona qual serviço sera utilizado pelo convivente
+2- Sistema: Sistema checa se ha vaga para a ação solicitada 
+3- Sistema: Sistema abre a opção para a leitura do QR Code e mostra o numero de vagas disponíveis 
+4- Ator: Funcionário escaneia o QR Code do convivente
+5- Sistema: Sistema valida o QR Code
+6- Sistema: Sistema salva a frequência da atividade sob o convivente em questão e decrementa o numero de vagas
