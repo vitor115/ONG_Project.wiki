@@ -32,4 +32,11 @@
 5. Sistema: Sistema checa a invalidade do QR Code apresentado
 6. Sistema: Sistema volta para o passo 4
 
+### Fluxo Alternativo de Check-In Passo-1(Opção oficina selecionada)
+
+1. Ator: Funcionario solicita a opcao oficina
+2. Ator: Funcionario seleciona a oficina desejada pelo convivente
+3. Sistema: Sistema abre a opção para a leitura do QR Code e mostra o numero de vagas disponíveis 
+4. Sistema: Sistema volta para o passo 4
+
 
