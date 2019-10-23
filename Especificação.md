@@ -40,3 +40,18 @@
 4. Sistema: Sistema volta para o passo 4
 
 
+***
+
+
+## Fluxo Principal de Encaminhamento
+
+1. Ator: Funcionário escolhe o centro de acolhimento 
+2. Sistema: Sistema abre a opção para a leitura do QR Code e mostra o numero de vagas disponíveis 
+3. Ator: Funcionário escaneia o QR Code do convivente
+4. Sistema: Sistema valida o QR Code
+5. Sistema: Sistema mostra a localização do local e as informações do convivente 
+
+Fluxo Alternativo de Acolhimento Passo-4(QR Code invalido)
+
+4. Sistema: Sistema checa a validade do QR Code apresentado
+5. Sistema: Sistema volta para o passo 1
