@@ -1,7 +1,7 @@
 ***
 
 ## **Diagrama de Classe**
-![Diagrama de Classes](https://cdn.discordapp.com/attachments/425776473299746816/636725629345333296/unknown.png)
+![](https://cdn.discordapp.com/attachments/425776473299746816/636725629345333296/unknown.png)
 ## Classes:
 
 * ONG: Órgão responsável pelos institutos de acolhimento, possuindo uma operação _CriarRestrições()_ já que é responsável pela organização e desenvolvimento de regras para serem aplicadas pelos funcionários nas instituições.
