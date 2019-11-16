@@ -1,10 +1,21 @@
 # Diagrama de Sequências
-## Cadastro - Vitor Ravacci Nunes de Oliveira
+## Cadastro 
+### - Vitor Ravacci Nunes de Oliveira
+
+***
 
 
 
-## Check-in - Pedro Joanini Cardoso
+
+## Check-in
+### - Pedro Joanini Cardoso 
+
+***
 
 
 
-## Encaminhamento - Lucas Toneto Pires
+
+## Encaminhamento 
+### - Lucas Toneto Pires
+
+***
