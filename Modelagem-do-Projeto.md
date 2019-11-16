@@ -24,7 +24,6 @@
 
 ![](https://cdn.discordapp.com/attachments/425776473299746816/628401978011025408/Modelo_Caso_de_Uso.jpg)
 ***
-![](https://cdn.discordapp.com/attachments/425776473299746816/636686136559009812/unknown.png)
 
 ## Atores:
 
