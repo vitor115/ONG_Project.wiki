@@ -49,7 +49,7 @@
 
 ### Caso de Uso Específico
 
-![Caso de Uso](https://cdn.discordapp.com/attachments/425776473299746816/636680643874390036/unknown.png)
+![Caso de Uso](https://cdn.discordapp.com/attachments/425776473299746816/636680746534305813/unknown.png)
 
 ### Telas do protótipo
 
@@ -73,7 +73,7 @@ Fluxo Alternativo de Acolhimento Passo-4(QR Code invalido)
 
 ### Caso de Uso Específico
 
-![Caso de Uso](https://cdn.discordapp.com/attachments/425776473299746816/636680746534305813/unknown.png)
+![Caso de Uso](https://cdn.discordapp.com/attachments/425776473299746816/636680643874390036/unknown.png)
 
 ### Telas do Protótipo
 
