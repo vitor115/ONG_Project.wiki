@@ -1,12 +1,12 @@
-##  Fluxo Principal de Cadastro
+##  Fluxo Principal de Associação
 
 1.  Ator: Funcionário recebe as informações passadas pelo novo convivente(Nome, nome da mãe e data de nascimento)
-1.  Sistema: Sistema pesquisa se as informações recebidas não foram previamente cadastradas
-1.  Sistema cadastra as informações do novo convivente
+1.  Sistema: Sistema pesquisa se as informações recebidas não foram previamente associadas
+1.  Sistema associa as informações do novo convivente
 
-###  Fluxo Alternativo de cadastro(Informações já cadastradas)
+###  Fluxo Alternativo de Associação(Informações já associadas)
 
-3. Sistemas: Sistema informa uma mensagem de erro "convivente já cadastrado"
+3. Sistemas: Sistema informa uma mensagem de erro "convivente já associado"
 4. Sistema: Sistema volta para o passo 1
 
 ### Caso de Uso Específico
