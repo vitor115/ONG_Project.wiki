@@ -9,7 +9,7 @@ Diagrama de Classes:
 
 ![](https://cdn.discordapp.com/attachments/425776473299746816/645698197414477825/unknown.png)
 
-
+***
 # Check-in
 ### Pedro Joanini Cardoso 
 Diagrama de Sequência:
@@ -24,7 +24,7 @@ Diagrama de Classes:
 
 
 
-
+***
 ## Encaminhamento 
 ### - Lucas Toneto Pires
 
