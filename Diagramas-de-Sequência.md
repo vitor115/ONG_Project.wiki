@@ -30,11 +30,9 @@ Diagrama de Classes:
 
 Diagrama de Sequência:
 
-![Diagrama de Sequência Encaminhamento]
-![](https://cdn.discordapp.com/attachments/621831879401799720/645793961881108480/83c54266-1544-4e73-9711-3e92e2dd12ea.JPG)
+![Diagrama de Sequência Encaminhamento](https://cdn.discordapp.com/attachments/621831879401799720/645793961881108480/83c54266-1544-4e73-9711-3e92e2dd12ea.JPG)
 
 Diagrama de Classes:
 
-https://cdn.discordapp.com/attachments/621831879401799720/645795204854579200/a53dbb6c-fa28-461d-ab5f-daa626073e04.JPG
-
+![](https://cdn.discordapp.com/attachments/621831879401799720/645795204854579200/a53dbb6c-fa28-461d-ab5f-daa626073e04.JPG)
 ***
